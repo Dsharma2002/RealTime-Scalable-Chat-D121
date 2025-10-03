@@ -1,0 +1,1 @@
+A scalable chat application using turborepo and websockets. Yarn is used for package management.
